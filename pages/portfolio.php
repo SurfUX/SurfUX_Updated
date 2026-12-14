@@ -313,6 +313,7 @@ foreach ($portfolio as $p) {
                                     'silverage-centre-kataragama-caresphere-elder',
                                     'aloka-elder-s-home-admin-dashboard',
                                     'maniq-ceylon-admin-dashboard',
+                                    'bizcore-business-management-software',
                                     'maniq-ceylon-e-catalogue-platform'
                                 ],
                                 true

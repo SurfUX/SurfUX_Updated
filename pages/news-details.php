@@ -354,6 +354,127 @@ $news = [
 ]
 
 
+,
+
+    /*
+    |--------------------------------------------------------------------------
+    | TOMMEE TIPPEE SRI LANKA — E-COMMERCE
+    |--------------------------------------------------------------------------
+    */
+    [
+        'id' => 'tommee-tippee-sri-lanka-ecommerce',
+        'title' => 'Tommee Tippee Sri Lanka Connects with SurfUX for a Premium Online Shopping Experience',
+        'category' => 'E-COMMERCE WEBSITE DEVELOPMENT',
+        'date' => 'December 2026',
+        'image' => BASE_URL . '/assets/img/portfolio/tommee-tippee.webp',
+        'intro' => 'SurfUX connected with Tommee Tippee Sri Lanka, representing the UK-based baby feeding and parent-care brand owned by Mayborn Group, to present its products through a polished and convenient online storefront.',
+        'paragraphs' => [
+            'Parents and families often look for trusted products and a convenient way to discover the items that support their everyday needs. A thoughtfully designed digital storefront can help make that journey clearer, more engaging and easier to navigate.',
+            'SurfUX worked on the e-commerce experience for Tommee Tippee Sri Lanka, bringing together product showcases, category-based browsing, lifestyle imagery and brand storytelling in a modern online shopping environment tailored to the local market.',
+            'The website experience is designed to help visitors explore product ranges intuitively, move between categories and engage with the brand through a cohesive digital presentation.',
+            'This collaboration reflects SurfUX’s work in creating customer-focused e-commerce experiences that combine visual design, structured product discovery and practical shopping functionality.'
+        ],
+        'highlights' => [
+            'Tommee Tippee is a UK-based brand owned by Mayborn Group',
+            'E-commerce website experience for the Sri Lankan market',
+            'Curated product showcases and category-based browsing',
+            'Lifestyle imagery and brand storytelling',
+            'Customer-focused online product discovery'
+        ],
+        'seo_title' => 'Tommee Tippee Sri Lanka E-Commerce Website | SurfUX',
+        'seo_description' => 'SurfUX connected with Tommee Tippee Sri Lanka to deliver a modern e-commerce experience with curated product showcases, category browsing and brand storytelling.',
+        'seo_keywords' => 'Tommee Tippee Sri Lanka, Mayborn Group, baby care ecommerce, baby feeding products online, SurfUX, ecommerce website development Sri Lanka'
+    ],
+
+    /*
+    |--------------------------------------------------------------------------
+    | CS GLOBAL TRADE & SERVICE — B2B AND BIZCORE
+    |--------------------------------------------------------------------------
+    */
+    [
+        'id' => 'cs-global-trade-bizcore',
+        'title' => 'CS Global Trade & Service’s Digital Platform Powered by Bizcore and SurfUX',
+        'category' => 'B2B E-COMMERCE & BUSINESS TECHNOLOGY',
+        'date' => 'December 2026',
+        'image' => BASE_URL . '/assets/img/portfolio/cs-global.webp',
+        'intro' => 'SurfUX is supporting CS Global Trade & Service with a modern B2B digital experience for industrial components, conveyor solutions and material-handling products, alongside Bizcore business technology.',
+        'paragraphs' => [
+            'Industrial sourcing often requires customers to identify the right components, understand technical requirements and communicate precise specifications before requesting a quotation.',
+            'SurfUX created a structured B2B product discovery experience for CS Global Trade & Service, serving the industrial supply and material-handling sector in Sri Lanka. The platform includes categorized product directories, intelligent search and streamlined quotation inquiry functionality.',
+            'Interactive inquiries and technical requirement collection help customers communicate their needs, while application-focused product guidance supports more informed product discovery.',
+            'The project also highlights Bizcore, SurfUX’s business management software, as part of the digital technology offering supporting connected business processes. Together, the experience emphasizes a practical, organized approach to industrial product sourcing and business operations.'
+        ],
+        'highlights' => [
+            'B2B digital experience for industrial supply',
+            'Conveyor and material-handling product discovery',
+            'Categorized product directory and intelligent search',
+            'Quotation requests and technical requirement collection',
+            'Bizcore business technology by SurfUX'
+        ],
+        'seo_title' => 'CS Global Trade & Service B2B Platform and Bizcore | SurfUX',
+        'seo_description' => 'Discover SurfUX’s B2B digital platform for CS Global Trade & Service with product discovery, quotation inquiries and Bizcore business technology.',
+        'seo_keywords' => 'CS Global Trade Service, Bizcore, industrial B2B website Sri Lanka, conveyor solutions, material handling, quotation request system, SurfUX'
+    ],
+
+    /*
+    |--------------------------------------------------------------------------
+    | DOSA & CHAAT KHAZANA — CANADA
+    |--------------------------------------------------------------------------
+    */
+    [
+        'id' => 'dosa-chaat-khazana-canada-restaurant',
+        'title' => 'A Warm Digital Welcome and Online Reservations for Dosa & Chaat Khazana',
+        'category' => 'RESTAURANT WEBSITE & ONLINE RESERVATIONS',
+        'date' => 'December 2026',
+        'image' => BASE_URL . '/assets/img/portfolio/dosa-chaat-khazana.webp',
+        'intro' => 'SurfUX connected with Dosa & Chaat Khazana in Canada through a premium restaurant website experience featuring menu discovery, brand storytelling and convenient online table reservations.',
+        'paragraphs' => [
+            'A restaurant website should do more than display a menu: it should communicate the atmosphere, introduce signature offerings and make it simple for guests to plan a visit.',
+            'SurfUX created a refined digital presence for Dosa & Chaat Khazana, presenting the restaurant through rich food imagery, thoughtfully organized menu categories, guest reviews and an inviting visual identity.',
+            'The website includes online table reservation functionality, allowing visitors to explore the dining experience and request a table through a convenient digital journey.',
+            'With clear navigation and a polished presentation, the platform helps connect the restaurant with diners and brings its hospitality experience into a modern online environment.'
+        ],
+        'highlights' => [
+            'Restaurant website for a Canadian dining brand',
+            'Menu and food-category browsing',
+            'Online table reservation system',
+            'Guest reviews and restaurant gallery',
+            'Premium hospitality-focused design'
+        ],
+        'seo_title' => 'Dosa & Chaat Khazana Canada Website and Reservations | SurfUX',
+        'seo_description' => 'SurfUX built a premium restaurant website for Dosa & Chaat Khazana in Canada with menu browsing, restaurant storytelling and online table reservations.',
+        'seo_keywords' => 'Dosa Chaat Khazana Canada, restaurant website Canada, online restaurant reservations, menu website, hospitality web design, SurfUX'
+    ],
+
+    /*
+    |--------------------------------------------------------------------------
+    | OPSEL MOBILE — ONGOING WEBSITE MANAGEMENT
+    |--------------------------------------------------------------------------
+    */
+    [
+        'id' => 'opsel-mobile-ongoing-ecommerce-management',
+        'title' => 'SurfUX Continues Ongoing E-Commerce Website Management for Opsel Mobile',
+        'category' => 'E-COMMERCE WEBSITE MANAGEMENT',
+        'date' => 'December 2026',
+        'image' => BASE_URL . '/assets/img/portfolio/opsel.webp',
+        'intro' => 'SurfUX provides ongoing website maintenance and content management support for Opsel Mobile in Thalawathugoda, helping maintain its online product catalogue and digital storefront.',
+        'paragraphs' => [
+            'A retail e-commerce website requires regular attention to keep product information, promotions and customer-facing content current as stock and business priorities change.',
+            'SurfUX continues to maintain the online store for Opsel Mobile in Thalawathugoda, Sri Lanka. Ongoing support includes keeping product listings and categories organized, updating promotional content and maintaining the website’s customer inquiry pathways.',
+            'The storefront presents mobile brands, trending products, latest stock highlights and customer information in a structured browsing experience. Regular website management helps the digital presence remain aligned with the retailer’s evolving catalogue and communications.',
+            'This is an ongoing website management engagement, reflecting SurfUX’s continued support beyond initial development and its commitment to helping businesses maintain a useful, up-to-date online presence.'
+        ],
+        'highlights' => [
+            'Ongoing e-commerce website management',
+            'Product catalogue and category updates',
+            'Promotional content and latest-stock highlights',
+            'Customer inquiry pathway maintenance',
+            'Opsel Mobile, Thalawathugoda, Sri Lanka'
+        ],
+        'seo_title' => 'Opsel Mobile E-Commerce Website Management | SurfUX',
+        'seo_description' => 'SurfUX provides ongoing e-commerce website maintenance and content management for Opsel Mobile in Thalawathugoda, Sri Lanka.',
+        'seo_keywords' => 'Opsel Mobile, Opsel Phones Thalawathugoda, ecommerce website management Sri Lanka, mobile phone online store, website maintenance, SurfUX'
+    ]
 
 ];
 
